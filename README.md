@@ -1,2 +1,8 @@
-# SDLC
-A repository for SDLC course
+# How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
+First crucial step is to have a detailed conversation with stakeholders or end users and to undestand their requests. Next, the requirements need to be broken into user stories and articulated into clear and non-ambiguous steps and their expected cosequences. After that, a team gathers for refinement session. Team members review the requirements, elaborate outline of their technical implementation and give estimates of effort to each stories. 
+User stories are crucial step in implementing user requirements as they contain concrete acceptance criteria, which facilitates development and testing. 
+# How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+After user stories are refined and estimated, they are ready for implementation. The traditional approach to development is writing the working code first and covering it with tests afterwards. With the spread of test-driven development it has become a common practice to write tests first, and then write the code that makes the tets pass. I believe that important idea to remember and to apply during future development is to cover code with unit and integration tests right after implementation or before it (in case of TDD).  
+# What does it mean to be a good team member in software development?
+I think, one of the most valuable traits for a good team member in software development is openness to collaboration and knowledge sharing. This trait is crucial for efficient participation in daily standups, refinement sessions and other 
+Scrum events, as well as for creating helpful documentatiion for future reference and for onboarding new team members. 
